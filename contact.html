@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Ministry of Agriculture</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top-header">
+    <div class="container">
+        <div class="contact-info">
+            <a href="tel:+251111234567" style="color: black; text-decoration: none;">
+                <i class="fas fa-phone"></i> +251 11 123 4567
+            </a>
+        </div>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/MoAEthiopia/" target="_blank" title="Facebook">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://twitter.com/MoA_Ethiopia" target="_blank" title="Twitter">
+                <i class="fab fa-twitter"></i>
+            </a>
+            <a href="https://www.youtube.com/@AgricultureEthiopia" target="_blank" title="YouTube">
+                <i class="fab fa-youtube"></i>
+            </a>
+            <a href="https://t.me/MoAEthiopianews" target="_blank" title="Telegram">
+                <i class="fab fa-telegram"></i>
+            </a>
+            <a href="mailto:info@moa.gov.et" title="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+    </div>
+</div>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo-placeholder">
+                        <img src="logo.png" style=" height: 60px; "></img>
+                    </div>
+                    <div class="site-title">
+                        <h1>Ministry of Agriculture</h1>
+                        <p>Government of Ethiopia</p>
+                    </div>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+<nav class="navbar">
+    <div class="container">
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+
+            <li class="has-dropdown">
+                <a href="about.html"><i class="fas fa-info-circle"></i> About Us <i class="fas fa-chevron-down"></i></a>
+            </li>
+            <li class="has-dropdown">
+                <a href="news.html"><i class="fas fa-newspaper"></i> News & Events <i class="fas fa-chevron-down"></i></a>
+            </li>
+            <li><a href="programs.html"><i class="fas fa-project-diagram"></i> Programs</a></li>
+            <li><a href="resources.html"><i class="fas fa-book"></i> Resources</a></li>
+            <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <ul class="breadcrumb">
+                <li><a href="index.html">Home</a></li>
+                <li>Contact</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2 class="section-title" style="text-align: left; margin-top: 0;">Get In Touch</h2>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Main Office Address</h4>
+                            <p>Ministry of Agriculture<br>
+                            P.O. Box 62347<br>
+                            Addis Ababa, Ethiopia</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone Numbers</h4>
+                            <p>Main: +251 11 123 4567<br>
+                            Fax: +251 11 123 4568<br>
+                            Hotline: 9191</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email Addresses</h4>
+                            <p>General: info@moa.gov.et<br>
+                            Public Relations: pr@moa.gov.et<br>
+                            Complaints: complaints@moa.gov.et</p>
+                        </div>
+                    </div>
+                    
+                    <div class="opening-hours">
+                        <h3>Office Hours</h3>
+                        <div class="hours-item">
+                            <span>Monday - Thursday</span>
+                            <span>8:30 AM - 5:30 PM</span>
+                        </div>
+                        <div class="hours-item">
+                            <span>Friday</span>
+                            <span>8:30 AM - 11:30 AM</span>
+                        </div>
+                        <div class="hours-item">
+                            <span>Saturday - Sunday</span>
+                            <span>Closed</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h2 class="section-title" style="text-align: left; margin-top: 0;">Send Us a Message</h2>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="complaint">Complaint</option>
+                                <option value="partnership">Partnership Opportunity</option>
+                                <option value="media">Media Inquiry</option>
+                                <option value="information">Information Request</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Our Location</h2>
+            <div class="map-container">
+                <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background-color: #e9ecef;">
+                    <div style="text-align: center;">
+                        <i class="fas fa-map-marker-alt" style="font-size: 60px; color: var(--primary-color); margin-bottom: 20px;"></i>
+                        <h3>Ministry of Agriculture</h3>
+                        <p>Addis Ababa, Ethiopia</p>
+                        <a href="https://maps.app.goo.gl/hmRnfT8tDMgJxZ6T6" class="btn" style="margin-top: 20px;">Get Directions</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="department-contacts">
+        <div class="container">
+            <h2 class="section-title">Contact Departments</h2>
+            <div class="departments-grid">
+                <div class="department-card">
+                    <h3>Crop Development Directorate</h3>
+                    <p><i class="fas fa-phone"></i> +251 11 123 4100</p>
+                    <p><i class="fas fa-envelope"></i> crops@moa.gov.et</p>
+                </div>
+                
+                <div class="department-card">
+                    <h3>Livestock Development Directorate</h3>
+                    <p><i class="fas fa-phone"></i> +251 11 123 4200</p>
+                    <p><i class="fas fa-envelope"></i> livestock@moa.gov.et</p>
+                </div>
+                
+                <div class="department-card">
+                    <h3>Natural Resources Management</h3>
+                    <p><i class="fas fa-phone"></i> +251 11 123 4300</p>
+                    <p><i class="fas fa-envelope"></i> naturalresources@moa.gov.et</p>
+                </div>
+                
+                <div class="department-card">
+                    <h3>Agricultural Extension</h3>
+                    <p><i class="fas fa-phone"></i> +251 11 123 4400</p>
+                    <p><i class="fas fa-envelope"></i> extension@moa.gov.et</p>
+                </div>
+                
+                <div class="department-card">
+                    <h3>Planning & Monitoring</h3>
+                    <p><i class="fas fa-phone"></i> +251 11 123 4500</p>
+                    <p><i class="fas fa-envelope"></i> planning@moa.gov.et</p>
+                </div>
+                
+                <div class="department-card">
+                    <h3>Public Relations</h3>
+                    <p><i class="fas fa-phone"></i> +251 11 123 4600</p>
+                    <p><i class="fas fa-envelope"></i> pr@moa.gov.et</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="mission-vision">
+        <div class="container">
+            <h2 class="section-title">Regional Agriculture Bureaus</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 50px;">
+                For local agricultural services and inquiries, please contact your regional agriculture bureau:
+            </p>
+            
+            <div class="mv-container">
+                <div class="mv-card">
+                    <div class="mv-icon">
+                        <i class="fas fa-map-pin"></i>
+                    </div>
+                    <h3>Oromia Bureau</h3>
+                    <p>Phone: +251 11 111 1111<br>
+                    Email: oromia@agri.gov.et</p>
+                </div>
+                <div class="mv-card">
+                    <div class="mv-icon">
+                        <i class="fas fa-map-pin"></i>
+                    </div>
+                    <h3>Amhara Bureau</h3>
+                    <p>Phone: +251 11 222 2222<br>
+                    Email: amhara@agri.gov.et</p>
+                </div>
+                <div class="mv-card">
+                    <div class="mv-icon">
+                        <i class="fas fa-map-pin"></i>
+                    </div>
+                    <h3>SNNPR Bureau</h3>
+                    <p>Phone: +251 11 333 3333<br>
+                    Email: snnpr@agri.gov.et</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="#" class="btn">View All Regional Contacts</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-columns">
+                <div class="footer-column">
+                    <h3>Ministry of Agriculture</h3>
+                    <p>The Ministry of Agriculture is responsible for leading the development of Ethiopia's agriculture sector through policy formulation, implementation, and coordination.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="news.html">News & Events</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Addis Ababa, Ethiopia</p>
+                        <p><i class="fas fa-phone"></i> +251 11 123 4567</p>
+                        <p><i class="fas fa-envelope"></i> info@moa.gov.et</p>
+                        <p><i class="fas fa-clock"></i> Mon - Fri: 8:30 AM - 5:30 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Ministry of Agriculture, Ethiopia. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
